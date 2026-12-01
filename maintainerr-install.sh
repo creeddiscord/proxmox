@@ -3,7 +3,7 @@ version: '3'
 
 services:
     maintainerr:
-        image: ghcr.io/jorenn92/maintainerr:latest # or jorenn92/maintainerr:latest
+        image: ghcr.io/maintainerr/maintainerr:latest # or maintainerr/maintainerr:latest
         container_name: maintainerr
         user: 1000:1000
         volumes:
